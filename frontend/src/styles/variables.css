@@ -1,0 +1,22 @@
+:root {
+    --primary-color: #2563eb;
+    --primary-dark: #1d4ed8;
+
+    --danger-color: #ef4444;
+    --success-color: #22c55e;
+
+    --text-dark: #0f172a;
+    --text-light: #64748b;
+
+    --bg-light: #f8fafc;
+    --bg-white: #ffffff;
+
+    --border-color: #cbd5e1;
+
+    --radius-sm: 8px;
+    --radius-md: 12px;
+    --radius-lg: 18px;
+
+    --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.08);
+    --shadow-md: 0 10px 25px rgba(15, 23, 42, 0.12);
+}

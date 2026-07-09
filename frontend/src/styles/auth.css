@@ -1,0 +1,125 @@
+/* ==========================================
+   AUTH PAGES
+========================================== */
+
+.auth-page{
+
+    min-height:100vh;
+
+    display:grid;
+
+    grid-template-columns:1fr 500px;
+
+    background:#f8fafc;
+
+}
+
+.auth-left{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#2563eb,#1e40af);
+
+    color:white;
+
+    padding:60px;
+
+}
+
+.brand{
+
+    max-width:450px;
+
+}
+
+.brand h1{
+
+    font-size:3rem;
+
+    margin:25px 0 15px;
+
+}
+
+.brand p{
+
+    line-height:1.8;
+
+    font-size:1.05rem;
+
+    opacity:.95;
+
+}
+
+.auth-right{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:40px;
+
+}
+
+.auth-right .card{
+
+    width:100%;
+
+    max-width:420px;
+
+}
+
+.auth-footer{
+
+    text-align:center;
+
+    margin-top:25px;
+
+    color:#64748b;
+
+}
+
+.auth-footer a{
+
+    color:#2563eb;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    margin-left:6px;
+
+}
+
+.auth-footer a:hover{
+
+    text-decoration:underline;
+
+}
+
+@media(max-width:900px){
+
+.auth-page{
+
+    grid-template-columns:1fr;
+
+}
+
+.auth-left{
+
+    display:none;
+
+}
+
+.auth-right{
+
+    padding:20px;
+
+}
+
+}
